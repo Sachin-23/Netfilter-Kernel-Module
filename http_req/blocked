@@ -1,0 +1,4 @@
+GET /index.html HTTP/1.1
+Host: blocking.com
+User-Agent: Curl/1.0
+Accept: text/html
